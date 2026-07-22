@@ -1,0 +1,12 @@
+{
+  "personagem_buscado": "Rey Skywalker",
+  "url_consultada": "https://swapi.dev/api/people/?search=Rey Skywalker",
+  "data_ingestao": "2026-07-22T10:07:43.968679",
+  "status_code": 200,
+  "resposta_api": {
+    "count": 0,
+    "next": null,
+    "previous": null,
+    "results": []
+  }
+}

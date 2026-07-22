@@ -1,0 +1,12 @@
+{
+  "personagem_buscado": "Ahsoka Tano",
+  "url_consultada": "https://swapi.dev/api/people/?search=Ahsoka Tano",
+  "data_ingestao": "2026-07-22T10:08:00.556191",
+  "status_code": 200,
+  "resposta_api": {
+    "count": 0,
+    "next": null,
+    "previous": null,
+    "results": []
+  }
+}

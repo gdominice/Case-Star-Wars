@@ -1,0 +1,13 @@
+nome_personagem,nome_swapi,altura_cm,massa_kg,genero,planeta_natal,especie,qtd_filmes,qtd_naves_distintas
+Boba Fett,Boba Fett,183.0,78.2,male,Kamino,Human,3,1
+C-3Po,C-3PO,167.0,75.0,n/a,Tatooine,Droid,6,0
+Chewbacca,Chewbacca,228.0,112.0,male,Kashyyyk,Wookie,4,2
+Darth Vader,Darth Vader,202.0,136.0,male,Tatooine,Human,4,1
+Han Solo,Han Solo,180.0,80.0,male,Corellia,Human,3,2
+Lando Calrissian,Lando Calrissian,177.0,79.0,male,Socorro,Human,2,1
+Leia Organa,Leia Organa,150.0,49.0,female,Alderaan,Human,4,0
+Luke Skywalker,Luke Skywalker,172.0,77.0,male,Tatooine,Human,4,2
+Obi-Wan Kenobi,Obi-Wan Kenobi,182.0,77.0,male,Stewjon,Human,6,5
+Palpatine,Palpatine,170.0,75.0,male,Naboo,Human,5,0
+R2-D2,R2-D2,96.0,32.0,n/a,Naboo,Droid,6,0
+Yoda,Yoda,66.0,17.0,male,unknown,Yoda's species,5,0

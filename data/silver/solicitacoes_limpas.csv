@@ -1,0 +1,17 @@
+id,nome_personagem,solicitado_por,prioridade,observacao,_fonte,_data_ingestao
+1,Boba Fett,Márcia Nuñez,1,confirmar com o cliente,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+2,Han Solo,,3,confirmar com o cliente,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+3,Palpatine,Ana Souza,3,,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+4,C-3Po,,2.0,urgente,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+5,Rey Skywalker,time de análise,2,urgente,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+7,Leia Organa,,1,confirmar com o cliente,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+8,R2-D2,,três,revisar depois,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+9,Chewbacca,Ana Souza,2,urgente,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+10,Obi-Wan Kenobi,João Pereira,1,confirmar com o cliente,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+12,Lando Calrissian,Ana Souza,3,,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+13,Luke Skywalker,Márcia Nuñez,3,,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+15,Ahsoka Tano,Márcia Nuñez,3,confirmar com o cliente,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+16,Yoda,João Pereira,alta,confirmar com o cliente,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+18,Din Djarin,João Pereira,3,nao é prioridade,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+20,Grogu,time de análise,1,,planilha_personagens_solicitados,2026-07-22T10:07:04.912350
+26,Darth Vader,Ana Souza,1,revisar depois,planilha_personagens_solicitados,2026-07-22T10:07:04.912350

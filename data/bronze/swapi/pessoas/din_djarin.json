@@ -1,0 +1,12 @@
+{
+  "personagem_buscado": "Din Djarin",
+  "url_consultada": "https://swapi.dev/api/people/?search=Din Djarin",
+  "data_ingestao": "2026-07-22T10:08:04.345180",
+  "status_code": 200,
+  "resposta_api": {
+    "count": 0,
+    "next": null,
+    "previous": null,
+    "results": []
+  }
+}

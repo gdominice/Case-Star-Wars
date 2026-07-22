@@ -1,0 +1,18 @@
+id,nome_personagem,produto,unidades_vendidas,receita_reais,mes_referencia,_fonte,_data_ingestao
+1,Luke Skywalker,Poster,100,1234.56,2026-01,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+2,R2-D2,Boneco de Pelúcia,26,900.74,2026-01,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+4,Lando Calrissian,Caneca,94,4832.85,2026-03,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+5,Yoda,Réplica de Sabre de Luz,139,2727.73,2026-01,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+6,Han Solo,Boneco de Pelúcia,110,1943.07,2026-01,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+8,C-3Po,Poster,25,1857.37,2026-02,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+9,Leia Organa,Action Figure,126,4581.77,2026-01,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+10,Darth Vader,Action Figure,80,3456.0,2026-01,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+11,Yoda,Réplica de Sabre de Luz,42,2100.0,,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+12,Luke Skywalker,Action Figure,83,1679.59,2026-02,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+13,Kylo Ren,Action Figure,15,675.0,2026-03,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+14,Boba Fett,Action Figure,143,1344.74,2026-03,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+16,Palpatine,Action Figure,34,4247.82,2026-03,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+17,Darth Vader,Réplica de Sabre de Luz,120,3550.79,2026-03,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+18,Chewbacca,Action Figure,106,1757.12,2026-01,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+19,Obi-Wan Kenobi,Réplica de Sabre de Luz,136,1554.98,2026-02,planilha_vendas_produtos,2026-07-22T10:07:04.915079
+20,Leia Organa,Caneca,,890.5,2026-01,planilha_vendas_produtos,2026-07-22T10:07:04.915079

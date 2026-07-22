@@ -1,0 +1,12 @@
+{
+  "personagem_buscado": "Grogu",
+  "url_consultada": "https://swapi.dev/api/people/?search=Grogu",
+  "data_ingestao": "2026-07-22T10:08:05.267233",
+  "status_code": 200,
+  "resposta_api": {
+    "count": 0,
+    "next": null,
+    "previous": null,
+    "results": []
+  }
+}
