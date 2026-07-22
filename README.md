@@ -5,6 +5,10 @@ personagens solicitados, a planilha de vendas e a SWAPI (API pública de
 Star Wars), pra entregar uma tabela pronta pra dashboard de priorização de
 personagens.
 
+## Visão Geral do Pipeline (Fluxograma)
+
+![Fluxograma do Pipeline](Fluxograma.png)
+
 ## Estrutura de pastas
 
 ```
