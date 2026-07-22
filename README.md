@@ -7,7 +7,7 @@ personagens.
 
 ## Visão Geral do Pipeline (Fluxograma)
 
-![Fluxograma do Pipeline](Fluxograma.png)
+![Fluxograma do Pipeline](Fluxograma.jpeg)
 
 ## Estrutura de pastas
 
