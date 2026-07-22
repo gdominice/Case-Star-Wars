@@ -69,7 +69,7 @@ já existe antes de gravar de novo.
 Na SWAPI, cada personagem e cada recurso (planeta, espécie, filme, nave) fica
 salvo em arquivo próprio, e só busco de novo se ainda não tiver salvo.
 
-**Silver**: aqui entram as etapas de limpeza e cruzamento, uma por parte:
+**Silver**: aqui entram as etapas de limpeza e cruzamento:
 
 **Personagens solicitados**: corrigi espaço/caixa/digitação, tirei linha sem
 nome e tirei duplicata (mantendo a primeira que aparece).
